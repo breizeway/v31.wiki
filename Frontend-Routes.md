@@ -7,7 +7,7 @@
   - [`/app/lists/:list_id`](#applistslist_id)
   - [`/app/lists/new`](#applistsnew)
   - [`/app/lists/:list_id/pick/:pick_id`](#applistslist_idpickpick_id)
-  - [`/app/lists/:listId/pick/new`](#applistslistidpicknew)
+  - [`/app/lists/:list_id/pick/new`](#applistslist_idpicknew)
 
 ## `/`
 *This is the spash page with info about the app*
@@ -57,7 +57,7 @@
 - `POST`
   - updates detail of pick specified with `pick_id`
 
-### `/app/lists/:listId/pick/new`
+### `/app/lists/:list_id/pick/new`
 - `GET`
   - Displays new pick form
 - `POST`
