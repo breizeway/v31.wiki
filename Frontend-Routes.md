@@ -3,7 +3,7 @@
 - [`/signup`](#signup)
 - [`/login`](#login)
 - [`/app`](#app)
-  - [`/app/lists/follows](#applistsfollows)
+  - [`/app/lists/follows`](#applistsfollows)
   - [`/app/lists/:list_id`](#applistslist_id)
   - [`/app/lists/new`](#applistsnew)
   - [`/app/lists/:list_id/pick/:pick_id`](#applistslist_idpickpick_id)
@@ -32,7 +32,7 @@
 - `GET`
   - redirects to `/app/lists/followed`
 
-### `/app/lists/follows
+### `/app/lists/follows`
 *This page displays lists you have followed*
 - `GET`
   - displays lists you have followed
