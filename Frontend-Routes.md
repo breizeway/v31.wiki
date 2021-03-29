@@ -1,4 +1,13 @@
 **Table of Contents**
+- [`/`](#)
+- [`/signup`](#signup)
+- [`/login`](#login)
+- [`/app`](#app)
+  - [`/app/lists/follows](#applistsfollows)
+  - [`/app/lists/:list_id`](#applistslist_id)
+  - [`/app/lists/new`](#applistsnew)
+  - [`/app/lists/:list_id/pick/:pick_id`](#applistslist_idpickpick_id)
+  - [`/app/lists/:listId/pick/new`](#applistslistidpicknew)
 
 ## `/`
 *This is the spash page with info about the app*
