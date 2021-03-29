@@ -1,8 +1,8 @@
 **Table of Contents**
 - [Tables](#tables)
   - [`users`](#users)
-  - [`events`](#events)
-  - [`days`](#days)
+  - [`lists`](#lists)
+  - [`picks`](#picks)
   - [`follows`](#follows)
 
 ## Tables
@@ -18,29 +18,29 @@
 | profile_image | varchar(500) |  |
 <br/>
 
-### `events`
+### `lists`
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
 | name | varchar(50) | not null |
-| description | text | not null |
+| description | text |  |
 | start_date | datetime | not null |
 | end_date | datetime | not null |
 | user_id | integer | not null, foreign key (references `users`) |
 <br/>
 
-### `days`
+### `picks`
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| media_source | varchar(500) | not null |
+| source | varchar(500) | not null |
 | date | datetime | not null |
 | description | text |  |
-| event_id | integer | not null, foreign key (references `events`) |
+| list_id | integer | not null, foreign key (references `lists`) |
 <br/>
 
 ### `follows`
 | column name | data type | details |
 | :- | :- | :- |
 | user_id | integer | not null, foreign key (references `users`) |
-| event_id | integer | not null, foreign key (references `events`) |
+| list_id | integer | not null, foreign key (references `lists`) |
