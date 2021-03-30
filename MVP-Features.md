@@ -4,6 +4,7 @@
 - [Picks](#picks)
 - [Follows](#follows)
 - [***Bonus***: Search](#bonus-search)
+- [***Bonus***: Comments](#bonus-comments)
 
 ## Authentication
 - *All* users may:
@@ -47,3 +48,12 @@
   - search for lists
   - search for users
   - view and interact with search results
+
+## ***Bonus***: Comments
+*Users may comment on lists and picks*
+- *Logged-in* users may:
+  - add comments to a list or pick
+  - view comments
+  - delete comments
+- *Logged-out* may
+  - view comments only
