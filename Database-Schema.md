@@ -22,7 +22,7 @@
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| name | varchar(50) | not null |
+| title | varchar(100) | not null |
 | description | text |  |
 | start_date | datetime | not null |
 | end_date | datetime | not null |
