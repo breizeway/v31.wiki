@@ -11,7 +11,7 @@
 | :- | :- | :- |
 | id | integer | not null, primary key |
 | username | varcher(50) | not null, unique |
-| email | varchar(100) | not null |
+| email | varchar(100) | not null, unique |
 | first_name | varchar(50) | not null |
 | last_name | varchar(50) | not null |
 | password | varchar(500) | not null |
