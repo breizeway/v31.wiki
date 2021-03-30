@@ -10,4 +10,4 @@ A map of database tables, fields, and relationships between tables
 Pages a user may visit
 
 ## [MVP Features](https://github.com/breizeway/picklist/wiki/MVP-Features)
-A list of minimum viable features to make Picklist a working website
+The minimum viable features to make Picklist a functioning website
