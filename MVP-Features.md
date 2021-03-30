@@ -55,5 +55,5 @@
   - add comments to a list or pick
   - view comments
   - delete comments
-- *Logged-out* may
+- *Logged-out* users may:
   - view comments only
