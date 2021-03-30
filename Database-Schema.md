@@ -33,9 +33,11 @@
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| source | varchar(500) | not null |
-| date | datetime | not null |
+| title | varchar(200) | not null |
 | description | text |  |
+| date | datetime | not null |
+| tmdb_id | integer | not null |
+| imdb_id | varchar(50) |  |
 | list_id | integer | not null, foreign key (references `lists`) |
 <br/>
 
